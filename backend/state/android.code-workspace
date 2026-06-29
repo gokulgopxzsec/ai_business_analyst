@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"path": "../../../../android"
+		},
+		{
+			"path": "../../../../auto_project"
+		},
+		{
+			"path": "../../../../../student-project"
+		},
+		{
+			"path": "../../../../../finance_ecosystem"
+		},
+		{
+			"path": "../../../../../financeos-crm"
+		},
+		{
+			"path": "../../../../../Desktop/flask_crud_project"
+		},
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../tutoorial"
+		}
+	],
+	"settings": {
+		"python-envs.defaultEnvManager": "ms-python.python:system"
+	}
+}

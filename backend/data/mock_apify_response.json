@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Kottayam Pharmacy",
+        "categoryName": "Pharmacy",
+        "address": "Kottayam - Kumarakom Rd, Kottayam, Kerala 686001",
+        "location": {
+            "lat": 9.5916,
+            "lng": 76.5221
+        },
+        "phone": "+91 481 256 1234",
+        "totalScore": 4.2,
+        "reviewsCount": 128
+    },
+    {
+        "title": "Wellness Medicos",
+        "categoryName": "Pharmacy",
+        "address": "MC Rd, Kottayam, Kerala 686001",
+        "location": {
+            "lat": 9.5850,
+            "lng": 76.5230
+        },
+        "phone": "+91 481 256 5678",
+        "totalScore": 4.5,
+        "reviewsCount": 84
+    },
+    {
+        "title": "Life Care Pharmacy",
+        "categoryName": "Pharmacy",
+        "address": "Near District Hospital, Kottayam, Kerala 686001",
+        "location": {
+            "lat": 9.5930,
+            "lng": 76.5210
+        },
+        "phone": "+91 481 256 9012",
+        "totalScore": 3.8,
+        "reviewsCount": 42
+    }
+]

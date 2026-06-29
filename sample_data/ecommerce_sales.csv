@@ -1,0 +1,13 @@
+date,region,product,revenue,orders
+2024-01-05,North,Widget Pro,12400,124
+2024-01-12,South,Widget Lite,8200,182
+2024-01-19,North,Widget Ultra,19800,66
+2024-01-26,East,Widget Pro,7600,76
+2024-02-02,West,Widget Lite,6100,135
+2024-02-09,North,Widget Ultra,22100,74
+2024-02-16,South,Widget Pro,5400,54
+2024-02-23,East,Widget Lite,9300,206
+2024-03-01,North,Widget Pro,15200,152
+2024-03-08,West,Widget Ultra,18700,62
+2024-03-15,South,Widget Lite,4100,91
+2024-03-22,East,Widget Pro,11300,113

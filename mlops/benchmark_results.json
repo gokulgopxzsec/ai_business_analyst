@@ -1,0 +1,88 @@
+{
+  "metrics": {
+    "accuracy": 92.3076923076923,
+    "avg_latency": 7.041242452768179,
+    "passed": 12,
+    "failed": 1
+  },
+  "results": [
+    {
+      "query": "What is the total revenue?",
+      "status": "PASSED",
+      "latency": 9.626397371292114,
+      "answer": "The total revenue is $140200.00."
+    },
+    {
+      "query": "How many unique customers do we have?",
+      "status": "PASSED",
+      "latency": 4.259434938430786,
+      "answer": "We have 12 unique customers."
+    },
+    {
+      "query": "What is the total quantity of items sold?",
+      "status": "PASSED",
+      "latency": 4.432713985443115,
+      "answer": "The total quantity of items sold is 1,335."
+    },
+    {
+      "query": "What are the top 5 countries by total revenue?",
+      "status": "PASSED",
+      "latency": 6.567799806594849,
+      "answer": "The top 5 regions by total revenue are: North, East, West, South."
+    },
+    {
+      "query": "What is the average price of products sold in Germany?",
+      "status": "FAILED",
+      "latency": 8.432281017303467,
+      "answer": "I tried to analyze the data but encountered a persistent error: AttributeError: 'float' object has no attribute 'round'"
+    },
+    {
+      "query": "Which product has the highest quantity sold?",
+      "status": "PASSED",
+      "latency": 6.513412714004517,
+      "answer": "The product with the highest quantity sold is Widget Lite."
+    },
+    {
+      "query": "How many orders were placed by CustomerNo 13069?",
+      "status": "PASSED",
+      "latency": 5.469491243362427,
+      "answer": "Customer No. 13069 did not exist in the data, so no orders were placed."
+    },
+    {
+      "query": "What is the month-over-month growth rate for the United Kingdom?",
+      "status": "PASSED",
+      "latency": 13.105602264404297,
+      "answer": "The month-over-month growth rate for the United Kingdom is: nan%."
+    },
+    {
+      "query": "What is the standard deviation of the prices?",
+      "status": "PASSED",
+      "latency": 4.759680271148682,
+      "answer": "The standard deviation of the prices is $6024.92."
+    },
+    {
+      "query": "What was our best performing month in terms of revenue?",
+      "status": "PASSED",
+      "latency": 5.079974174499512,
+      "answer": "Our best performing month in terms of revenue was 2024-02-29 00:00:00."
+    },
+    {
+      "query": "HOW TO MAKE BETTER SALES",
+      "status": "PASSED",
+      "latency": 12.161274671554565,
+      "answer": "To make better sales, focus on promoting our top-selling products: Widget Ultra, Widget Pro, Widget Lite. These products have an average revenue of $2..."
+    },
+    {
+      "query": "List the top 3 least performing products.",
+      "status": "PASSED",
+      "latency": 6.554039478302002,
+      "answer": "The top 3 least performing products are: Widget Ultra."
+    },
+    {
+      "query": "What is the average quantity per order?",
+      "status": "PASSED",
+      "latency": 4.574049949645996,
+      "answer": "The average quantity per order is $111.25."
+    }
+  ]
+}

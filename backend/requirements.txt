@@ -1,0 +1,15 @@
+fastapi==0.136.3
+uvicorn[standard]==0.48.0
+python-multipart==0.0.29
+pandas==3.0.3
+httpx==0.28.1
+pydantic==2.12.5
+python-dotenv==1.0.1
+matplotlib==3.10.0
+scikit-learn==1.6.1
+fpdf2==2.8.2
+numpy==2.4.6
+yfinance==0.2.40
+cachetools==5.3.3
+newsapi-python==0.2.7
+lxml_html_clean==0.4.5
